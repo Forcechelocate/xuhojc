@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+BTCMarkets Exchange API specification
+================================
+
+Documentation
+-------------
+https://github.com/BTCMarkets/API/wiki/Introduction

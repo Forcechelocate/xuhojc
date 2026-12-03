@@ -1,0 +1,21 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+package org.knowm.xchange.coincheck.dto;
+
+import static org.assertj.core.api.Assertions.assertThat;
+
+import com.fasterxml.jackson.databind.ObjectMapper;
+import lombok.SneakyThrows;
+import org.junit.jupiter.api.Test;
+
+class CoincheckExceptionTest {
+  @Test
+  @SneakyThrows
+  void parse() {
+    String json = "{\"success\":false,\"error\":\"invalid pair\"}";
+    CoincheckException ex = new ObjectMapper().readValue(json, CoincheckException.class);
+    ex.setHttpStatusCode(400);
+    assertThat(ex.isSuccess()).isFalse();
+    assertThat(ex.getError()).isEqualTo("invalid pair");
+    assertThat(ex.getMessage()).isEqualTo("invalid pair (HTTP status code: 400)");
+  }
+}

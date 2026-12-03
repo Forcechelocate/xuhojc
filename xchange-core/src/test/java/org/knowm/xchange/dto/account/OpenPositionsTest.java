@@ -1,0 +1,39 @@
+package org.knowm.xchange.dto.account;
+
+import static org.assertj.core.api.AssertionsForClassTypes.assertThat;
+
+import com.fasterxml.jackson.databind.ObjectMapper;
+import java.math.BigDecimal;
+import java.util.ArrayList;
+import java.util.List;
+import org.junit.jupiter.api.Test;
+import org.knowm.xchange.currency.CurrencyPair;
+
+class OpenPositionsTest {
+
+  @Test
+  void openPositionJsonMarchallTest() throws Exception {
+
+    List<OpenPosition> openPositionList = new ArrayList<>();
+    OpenPosition openPosition =
+        OpenPosition.builder()
+            .instrument(CurrencyPair.BTC_USD)
+            .type(OpenPosition.Type.LONG)
+            .price(BigDecimal.ONE)
+            .size(BigDecimal.ONE)
+            .liquidationPrice(BigDecimal.TEN)
+            .build();
+    openPositionList.add(openPosition);
+    openPositionList.add(OpenPosition.builder().instrument(CurrencyPair.BTC_USD).build());
+    openPositionList.add(openPosition);
+    OpenPositions openPositions = new OpenPositions(openPositionList);
+
+    String json = new ObjectMapper().writeValueAsString(openPositions);
+
+    OpenPositions result = new ObjectMapper().readValue(json, OpenPositions.class);
+
+    assertThat(result).isInstanceOf(OpenPositions.class);
+    assertThat(result.getOpenPositions().get(0)).isInstanceOf(OpenPosition.class);
+    System.out.println(result.getOpenPositions());
+  }
+}

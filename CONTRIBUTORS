@@ -1,0 +1,645 @@
+XChange is developed by Knowm Inc. members and the open-source community.
+
+We thank all of our contributors: https://github.com/timmolter/xchange/graphs/contributors 
+
+For the detailed history of contributions of a given file, try
+
+    git blame file
+
+To see line-by-line credits and to see the change log even across renames and rewrites, try
+
+    git log --follow file
+
+Copyright is held by the original contributor according to the versioning history; see LICENSE.
+
+The following list of authors was automatically generated from the XChange project's git repo with the command:
+
+    git log --format='%aN' | sort -u
+
+陈晔
+孟义人
+小田謙太郎
+=
+Aaron Jang
+AbstractBike
+Achterhoeker
+Adam from WALCZAK.IT
+Adam Netočný
+Adam Walczak
+AGP-PC\AliGökalp
+ahmetoz
+ajdev
+akuloff
+Alejandro Reyero
+aleks-azen
+aleksazen@gmail.com
+Aleksey Baryshnikov
+alessandro luppi
+Alex
+Alex Dupre
+Alex Nugent
+Alexander
+Alexander Bartash
+Alexander Krist
+Alexey Kopylov
+Alexey Syrtsev
+Alexey Z
+alfio
+alimac87
+Alin Breaban
+Allen Day
+alobarev
+Alvin Singh
+alwinc
+Amjad
+amjad1210
+Anatoliy Sablin
+Andraž
+Andre Reiter
+André Reiter
+Andrea Fossi
+Andreas Joelsson
+Andrew Gurinovich
+Andrew Lalis
+Anthony Tsang
+anton
+Anton.Malyshkin
+anw
+apaygh
+Arran Duff
+Arsentii Nerushev
+Arthurm1
+Artur
+Artur M
+artvel
+b00lean
+Baffo32
+Baqirrizvidev
+Bartosz Milczarek
+Bashar Saleh
+belerweb
+Benedict Wong
+Benedikt Bünz
+Benjamin Trapani
+BenTrapani
+bharris
+bidlako
+Bilgin Ibryam
+bobeagle
+bolo
+bolobox
+boppleton
+Boppleton Industries
+Boris Aksenov
+brilliantnut
+bronko
+bronoman
+brox
+Bruno Volpato
+Bryan
+Bryan Hernandez
+bryantharris
+cacofish
+cacofishadct
+caleb
+Caleb Allen
+Carbo Kuo
+Carlos Lopez-Camey
+cd2357
+CDP
+cduplessis3
+Celebrate-future
+charvam
+Chris Cannell
+Chris Rico
+Christiaan
+Christian Strässle
+claude
+Claus235
+coinlover75
+conspyrosy
+Cray Imperative
+Cristian Lucaci
+Cryptonit Exchange
+cymp
+cyril
+Cyril
+cyrus
+d.skalenko
+Damiano Derin
+dani_devoneko
+Daniel
+Daniel Cohen
+Daniela Hajnikova
+danielgarciaperez
+Danilo Guimarães
+Dany Pageau
+datbui
+Dave Seyb
+David FRANCOIS
+David Jirovec
+David Kreutzer
+david-yam
+daz
+denis
+Denis
+Dennis Ruhe
+dependabot-preview[bot]
+dependabot[bot]
+desinerlee
+deveth0
+Devin Smith
+dhenry
+dhyabi2
+dimecoin
+Djihad BENGATI
+Dmitri Ess
+Dmitri Karpovich
+Dmitry Fedorenko
+Dmitry Pisklov
+Dmitry Sklyadnev
+Dolezal Zdenek
+dominum018
+Donald Jackson
+doublesharp
+douggie
+Douggie
+dovamir
+dozd
+DrawFun
+Dynamikey
+dyorgio
+earce
+emendamus
+Enrique Gonzalez
+Eric Anderson
+Erick
+Erick Arce
+Erland Lewin
+Eugene Schava
+evdubs
+evRusin
+EzBar
+Ezer Bar-Aviv
+ezhik97
+Fabian
+Fabien André
+Facundo Velazquez
+Felipe Micaroni Lalli
+fenwulf
+Ferdi-135
+Filip Ocelka
+firepol
+Flemingjp
+Foat Akhmadeev
+fozerol
+Frank Kaiser
+gaamox@tutanota.com
+garciapd
+Gary Rowe
+geck64
+Genadi Ivanov
+GENERAL BYTES
+GENiALi
+George Soultos
+Gianluigi
+Giedrius
+Giedrius Koksta
+Giedrius Kokšta
+Gilbert Kimutai
+Giridhar Nandigam
+GlassOfWhiskey
+glebreutov
+gmorpheme
+godoorsun
+Gokalp Peker
+gpwclark
+Graham Crockford
+Greg
+Gregor Gaertner
+Grégory ELHAIMER
+Guang YANG
+Guillaume Labbé-Morissette
+Guillaume Morissette
+Guillaume Toison
+HairyFotr
+Han Changsoo
+hardsky
+harvey.yue
+harveyyue
+hbwhyte
+henry
+Henry Wong
+Herman Korolevskyi
+Herman Ofenböck
+herman.korolevsky
+hkscfreak
+huguanrui
+hurricup
+hwiceberg
+Hypeon
+Ian W
+Ignacio Larranaga
+Igor Velichkevich
+Igor.Velichkevich
+Ilya Smirnov
+interwater
+Ishita Chaurasia
+Iury V. Vinogradov
+Ivan S.
+Ivan Solomonoff
+ivan.kosianenko
+Ivelin Velkov
+Ivo Galic
+Jack McKenzie
+Jakub Čech
+Jakub Kalicki
+Jakub Minarovič
+jakubkalicki
+James
+James Edwards
+James Fleming
+jamespedwards42
+Jan Akerman
+Jan Handrich
+Jan Vojt
+Jan X Marek
+Jan-Terje Sørensen
+Janosch Gräf
+Jaroslaw Wisniewski
+Jason
+jasonliu119
+JasonnnW3000
+jchoinski
+jclaruelle
+jcuypers
+Jean-Baptiste Dusseaut
+Jean-Baptiste DUSSEAUT
+Jean-Pierre Froud
+jecker
+JH
+Jianzhong Chen
+Jim Northrup
+JJag
+JK
+jkolenko
+jlochman
+jmcklondonuk
+Joakim Johansson
+Joe Zhou
+Johan Lindkvist
+Johannes Zweng
+John Bergqvist
+johndemic
+Jonathan Heusser
+Jonathan Leitschuh
+Jonathan Tse
+Jonny Heggheim
+Joseph Marcilla
+Josua Troesch
+jseiden12
+Juan
+Juan Fernandez
+Julian Liebl
+Juliusz Choinski
+Jure Grabnar
+Justin Ramsey
+kaiserfr
+Kaixiang
+Kaixiang Wang
+KaixiangWang
+Kalle Rosenbaum
+Kamalakannan R
+Kamil Żbikowski
+Karel Hovorka
+karelhovorka
+Karol Pysniak
+karol.pysniak@turbineam.com
+Karsten Nilsen
+kavindu ishara
+Ken Fehling
+Kenneth Jorgensen
+Keshav Sirohi
+kevin
+Kevin Britz
+Kevin Gates
+Kevin Jannis
+kevin tan
+kevinstl
+kevintan
+Khye
+Khye Ean Low
+kisapmata
+kkyovsky
+Kolozsy Gábor
+Konstantin Alexandrov
+Konstantin Indjov
+Konstantin Tenman
+Kopylov Oleksii
+kpysniak
+kristjangrm
+Krystian Nowak
+Krzysiek
+Krzysztof Cieślak
+kubacech
+kubasienki
+kybercryst4l
+kyr7
+Lang Christian-Gabriel
+lapoor
+lazy_p@163.com
+lazyp
+Lee Cooper
+leeyazhou
+leon
+Leonardo Flores
+Leone Lisboa Magevski
+Leonid Shamis
+Leon·Lan
+lichunmao
+LifeIsGoodMF
+Livio Tinnirello
+llacina
+Low Khye Ean
+Luca Forni
+Luca Rosellini
+Lukáš Krejza
+Lukas Zaoralek
+lukasz.drygala
+lukaszaoralek
+lvxiao
+m4g4
+Macarse
+maghteriton
+makarid
+Makarid
+Manuel Polo
+Marc Deveaux
+Marius Hillenbrand
+Mark Anderson
+MartianTech
+Martin
+Martin Jones
+Martin Kubliniak
+Martin Stachon
+Martin Zdarsky
+martinkyov
+MartinKyovsky
+Marvin W
+Massimiliano Gerardi
+Matej Spiller Muys
+Math Vadash
+Mathijs Vogelzang
+Matija Mazi
+matija.mazi@gmail.com
+matt pearson
+Matt Read
+Matt Vadash
+Matt Van Horn
+Matt Whitlock
+Matthew Downey
+Matthew Peacock
+matze-see
+mautomic
+Mavym246
+Max Guo
+Maxim Fefilov
+Maxim Feofilov
+MaximFeofilov
+mazi
+mdeverdelhan
+Mehmet Fatih Gultekin
+mengyiren
+mert güner
+Mert Güner
+MertGorates
+MertGuner
+mfarid
+mharris021
+Micah Lerner
+Michael Lagace
+Michael Lagacé
+michaelscheung
+midnightcoder
+Miha Vidmar
+miho
+Mike Gerlyand
+Mikelle
+Mikhail Wall
+mikhail.petrov
+mikhw
+milczu
+Mindaugas Rolius
+MiroDoan
+Miron Balcerzak
+Miroslav Doan
+Miso Oprendek
+Mladen Markov
+mnapier
+moardm
+Moritz Habegger
+moritzhabegger
+mrmx
+Muffon
+mw
+nado04@gmail.com
+nakedpony
+Nathan King
+Nibaru
+Nicolas Pinot
+nicostouch
+Niels
+Niels Draaisma
+nihiluis
+Nikita Belenkiy
+Niko Schmuck
+nimrood
+nodarret
+Norbert Gogiel
+Norbert Sándor
+npomfret
+nxtpool@gmail.com
+o
+ObsessiveOrange
+octoberfestuser
+odaken
+Oleg Danilov
+Oleg Khomenko
+Oliver Drotleff
+Oscar Francia
+Pablo Lopez
+Pan, Xinyang
+Panchen
+Paolo Rendano
+paul
+pavel
+Pavel Chertalev
+Pavel Niedoba
+Pavlo Pastushok
+Paweł Jendrusik
+Pawel Piechowiak
+pchertalev
+perlboy
+Peter Keeler
+Peter N. Steinmetz
+Petr Sigl
+Piero Ottuzzi
+Pierre Leandre
+piotr
+Piotr Ladyzynski
+Piotr Ładyżyński
+pipixi
+pnkwpk
+pozheg
+Premek
+Premysl Vyhnal
+procyon
+pw4work
+Rachid
+RadeK
+Radovan Panák
+Radu
+Rafal Krupinski
+Rafał Krupiński
+Raphael Voellmy
+Raphael Vullriede
+rastooo
+renasse
+Richard Flint
+rizer
+rizer1980
+Robert Felker
+Robert Fiser
+Roberto Santacroce Martins
+Roei Bar Aviv
+roeiba
+Roger Peyer
+Roman Belkov
+Roman Shterenzon
+Ronald Bultman
+rpanak-generalbytes
+rRajivramachandran
+Rudy Godoy
+Ryan Fox
+Ryan Sundberg
+Saeid Rastak
+Sascha
+Sascha Zieger
+scuevas-bc
+seanrobb
+Sebastiaan van Erk
+Sebastian Emler
+Sébastien Koch
+sebastienkoch
+semihunaldi
+senecaso
+Sergey Belyakov
+Sergey Lukashevich
+Sergey Tselovalnikov
+Sergii Pogodin
+Sergio Rodriguez
+Sharang Gupta
+sikerdebaard
+Sikerdebaard
+simonkeliuotis
+sirilicious
+sizmestiev
+skipster
+sm1l3
+Snailz
+Sohnoun
+sowhynot
+Spyros Stylianou
+stachon
+Stefan-Fritzsche
+Stéfanie Loiseleur
+Stéphane Traumat
+stephane-coulomb
+Steven te Brinke
+stevenuray
+straumat
+Stuart Low
+suchac
+Sumedha Saxena
+swiesend
+sydowma
+Sylvain
+T Savo
+Tangjun He
+taoruifu
+tbosman
+The Gitter Badger
+theluckysuccess
+Themis Vassiliadis
+Theofanis Pantelides
+Thomas Diesler
+Thomas Muhm
+Tiger Fok
+Tillerino
+tim
+Tim Molter
+Tim Ross
+timmolter
+TM Lee
+tobakk
+Tobias
+Tomas Cere
+Tomas Klus
+Tomáš Procházka
+Tong Yang
+Tony Skulk
+tonykwok1992
+tplansky
+Travis Bullock
+Travis Collins
+Travis Savo
+Treer Zoltán
+trix
+trix13
+TrojaNFlash
+ts-00
+U-TORA\cristian.lucaci
+Ujjwal Kabra
+undecaf
+Uwe
+Vadims Grusas
+Valentin
+Valentin Stavetski
+Vassilis Papavassiliou
+Vassilis Ppapavassiliou
+Vasyl Parasyna
+vasylp3
+veken0m
+Victor Didenko
+Victor Mezrin
+Viktor Szathmáry
+Viktor.Zakalyuzhnyy
+vitaha93
+vitalii
+vlad
+vulicevic
+w0lph
+walec51
+water0126
+Werner Vos
+will
+Wojciech Langiewicz
+wvr
+ww3456
+Wyatt Endres
+yalevokhin
+YANG MING
+Yang Yang
+Ye Chen
+Yegor Pavlenko
+Ying Zhe Chong
+Yoobi
+Your Name
+Youssef Jradeh
+Yuki INOUE
+Yuriy
+Zach Holmes
+zdary
+Zdenek Dolezal
+zholmes
+Zorge.R

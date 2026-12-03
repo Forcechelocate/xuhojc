@@ -1,0 +1,32 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+package info.bitrich.xchangestream.coinjar;
+
+import info.bitrich.xchangestream.core.StreamingExchange;
+import info.bitrich.xchangestream.core.StreamingExchangeFactory;
+import info.bitrich.xchangestream.core.StreamingTradeService;
+import io.reactivex.rxjava3.disposables.Disposable;
+import org.junit.jupiter.api.Test;
+import org.knowm.xchange.ExchangeSpecification;
+import org.knowm.xchange.utils.AuthUtils;
+
+class CoinjarUserTradesExample {
+
+  @Test
+  void runTest() {
+    ExchangeSpecification defaultExchangeSpecification =
+        new ExchangeSpecification(CoinjarStreamingExchange.class);
+
+    AuthUtils.setApiAndSecretKey(defaultExchangeSpecification);
+
+    if (defaultExchangeSpecification.getApiKey() != null) {
+      StreamingExchange exchange =
+          StreamingExchangeFactory.INSTANCE.createExchange(defaultExchangeSpecification);
+      exchange.connect().blockingAwait();
+      StreamingTradeService streamingTradeService = exchange.getStreamingTradeService();
+
+      Disposable disposable =
+          streamingTradeService.getUserTrades(null).test().awaitCount(1).assertNoErrors();
+      disposable.dispose();
+    }
+  }
+}

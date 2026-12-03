@@ -1,0 +1,24 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+package org.knowm.xchange.binance.dto.trade;
+
+import com.fasterxml.jackson.annotation.JsonCreator;
+
+public enum OrderStatus {
+  NEW,
+  PARTIALLY_FILLED,
+  FILLED,
+  CANCELED,
+  PENDING_CANCEL,
+  REJECTED,
+  EXPIRED,
+  EXPIRED_IN_MATCH;
+
+  @JsonCreator
+  public static OrderStatus getOrderStatus(String s) {
+    try {
+      return OrderStatus.valueOf(s);
+    } catch (Exception e) {
+      throw new RuntimeException("Unknown order status " + s + ".");
+    }
+  }
+}

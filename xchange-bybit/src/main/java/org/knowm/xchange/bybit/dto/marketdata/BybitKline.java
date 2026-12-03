@@ -1,0 +1,22 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+package org.knowm.xchange.bybit.dto.marketdata;
+
+import com.fasterxml.jackson.annotation.JsonFormat;
+import lombok.Builder;
+import lombok.Value;
+import lombok.extern.jackson.Jacksonized;
+
+@Builder
+@Jacksonized
+@Value
+@JsonFormat(shape = JsonFormat.Shape.ARRAY)
+public class BybitKline {
+
+  String startTime;
+  String openPrice;
+  String highPrice;
+  String lowPrice;
+  String closePrice;
+  String volume;
+  String turnover;
+}

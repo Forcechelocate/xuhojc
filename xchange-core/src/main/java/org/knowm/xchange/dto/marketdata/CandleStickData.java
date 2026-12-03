@@ -1,0 +1,25 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+package org.knowm.xchange.dto.marketdata;
+
+import java.io.Serializable;
+import java.util.Collections;
+import java.util.List;
+import lombok.Getter;
+import lombok.ToString;
+import org.knowm.xchange.instrument.Instrument;
+
+@ToString
+public class CandleStickData implements Serializable {
+
+  @Getter private final Instrument instrument;
+  private final List<CandleStick> candleSticks;
+
+  public CandleStickData(Instrument instrument, List<CandleStick> candleSticks) {
+    this.instrument = instrument;
+    this.candleSticks = candleSticks;
+  }
+
+  public List<CandleStick> getCandleSticks() {
+    return Collections.unmodifiableList(candleSticks);
+  }
+}

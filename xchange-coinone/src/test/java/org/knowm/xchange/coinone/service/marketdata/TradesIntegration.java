@@ -1,0 +1,24 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+package org.knowm.xchange.coinone.service.marketdata;
+
+import static org.assertj.core.api.Assertions.assertThat;
+
+import org.junit.jupiter.api.Test;
+import org.knowm.xchange.Exchange;
+import org.knowm.xchange.ExchangeFactory;
+import org.knowm.xchange.ExchangeSpecification;
+import org.knowm.xchange.coinone.CoinoneExchange;
+import org.knowm.xchange.currency.CurrencyPair;
+import org.knowm.xchange.dto.marketdata.Trades;
+import org.knowm.xchange.service.marketdata.MarketDataService;
+
+class TradesIntegration {
+  @Test
+  void TradesTest() throws Exception {
+    ExchangeSpecification exSpec = new ExchangeSpecification(CoinoneExchange.class);
+    Exchange exchange = ExchangeFactory.INSTANCE.createExchange(exSpec);
+    MarketDataService marketDataService = exchange.getMarketDataService();
+    Trades trades = marketDataService.getTrades(CurrencyPair.ETH_BTC, CoinoneExchange.period.hour);
+    assertThat(trades).isNotNull();
+  }
+}

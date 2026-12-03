@@ -1,0 +1,61 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+*.ips
+
+# Eclipse
+.settings/
+.metadata/
+.classpath
+.project
+
+#NetBeans
+nb-configuration.xml
+nbactions.xml
+
+# VSCode
+.vscode
+
+# Generated
+target/
+javadoc/
+bin/
+log/
+classes/
+
+# maven wrapper
+.mvn
+mvnw
+mvnw.cmd
+
+
+# Misc.
+.DS_Store
+*.swp
+*.swo
+
+# externalized configuration file for keys
+exchangeConfiguration.json
+*secret.keys
+
+# emacs
+*~
+\#*\#
+
+# ignore tags
+GTAGS
+GRTAGS
+GPATH
+GSYMS
+
+# Claude Code
+.claude/
+
+# Junie
+.junie
+
+# AgentBridge
+.agentbridge/

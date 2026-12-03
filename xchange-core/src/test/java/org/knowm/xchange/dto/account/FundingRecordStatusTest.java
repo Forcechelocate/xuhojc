@@ -1,0 +1,51 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+package org.knowm.xchange.dto.account;
+
+import static java.math.BigDecimal.ONE;
+import static org.assertj.core.api.Assertions.assertThat;
+import static org.knowm.xchange.currency.Currency.BTC;
+import static org.knowm.xchange.dto.account.FundingRecord.Type.DEPOSIT;
+
+import org.junit.jupiter.api.Test;
+import org.knowm.xchange.dto.account.FundingRecord.Status;
+
+class FundingRecordStatusTest {
+
+  @Test
+  void shouldProcessStatusDescriptionNormal() throws Exception {
+    testStatusDesc("PROCESSING", "foo", FundingRecord.Status.PROCESSING, "foo");
+  }
+
+  @Test
+  void shouldProcessStatusToUpercase() throws Exception {
+    testStatusDesc("Complete", "bar", FundingRecord.Status.COMPLETE, "bar");
+  }
+
+  @Test
+  void shouldProcessNullDescription() throws Exception {
+    testStatusDesc("COMPLETE", null, FundingRecord.Status.COMPLETE, null);
+  }
+
+  private void testStatusDesc(
+      String statusInput,
+      String descriptionInput,
+      FundingRecord.Status expectedStatus,
+      String expectedDescription) {
+    final FundingRecord fundingRecord =
+        FundingRecord.builder()
+            .address("")
+            .currency(BTC)
+            .amount(ONE)
+            .internalId("")
+            .blockchainTransactionHash("")
+            .type(DEPOSIT)
+            .status(Status.resolveStatus(statusInput))
+            .fee(ONE)
+            .balance(ONE)
+            .description(descriptionInput)
+            .build();
+
+    assertThat(fundingRecord.getStatus()).isEqualTo(expectedStatus);
+    assertThat(fundingRecord.getDescription()).isEqualTo(expectedDescription);
+  }
+}

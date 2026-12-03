@@ -1,0 +1,42 @@
+// 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+package info.bitrich.xchangestream.deribit;
+
+import static org.junit.jupiter.api.Assumptions.assumeTrue;
+
+import info.bitrich.xchangestream.core.StreamingExchange;
+import info.bitrich.xchangestream.core.StreamingExchangeFactory;
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.BeforeEach;
+import org.knowm.xchange.ExchangeSpecification;
+
+public class DeribitStreamingExchangeIT {
+
+  public static StreamingExchange exchange;
+
+  @BeforeAll
+  static void setup() {
+    ExchangeSpecification spec =
+        StreamingExchangeFactory.INSTANCE
+            .createExchangeWithoutSpecification(DeribitStreamingExchange.class)
+            .getDefaultExchangeSpecification();
+    spec.setApiKey(System.getProperty("apiKey"));
+    spec.setSecretKey(System.getProperty("secretKey"));
+
+    exchange = StreamingExchangeFactory.INSTANCE.createExchange(spec);
+
+    exchange.connect().blockingAwait();
+  }
+
+  @BeforeEach
+  void exchangeReachable() {
+    assumeTrue(exchange.isAlive(), "Exchange is unreachable");
+  }
+
+  @AfterAll
+  static void cleanup() {
+    if (exchange.isAlive()) {
+      exchange.disconnect().blockingAwait();
+    }
+  }
+}

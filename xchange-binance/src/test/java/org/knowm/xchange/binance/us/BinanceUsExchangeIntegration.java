@@ -1,0 +1,58 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+package org.knowm.xchange.binance.us;
+
+import static org.assertj.core.api.Assertions.assertThat;
+
+import org.junit.jupiter.api.Assumptions;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Test;
+import org.knowm.xchange.Exchange;
+import org.knowm.xchange.ExchangeFactory;
+import org.knowm.xchange.ExchangeSpecification;
+import org.knowm.xchange.binance.BinanceUsExchange;
+import org.knowm.xchange.binance.dto.meta.BinanceSystemStatus;
+import org.knowm.xchange.binance.service.BinanceUsAccountService;
+
+public class BinanceUsExchangeIntegration {
+  protected static BinanceUsExchange exchange;
+
+  @BeforeAll
+  static void beforeClass() throws Exception {
+    createExchange();
+  }
+
+  @Test
+  void setupIsCorrect() {
+    ExchangeSpecification specification = exchange.getDefaultExchangeSpecification();
+    assertThat(specification.getExchangeName().equalsIgnoreCase("Binance US")).isTrue();
+    assertThat(specification.getSslUri().equalsIgnoreCase("https://api.binance.us")).isTrue();
+    assertThat(specification.getHost().equalsIgnoreCase("www.binance.us")).isTrue();
+    assertThat(specification.getExchangeDescription().equalsIgnoreCase("Binance US Exchange."))
+        .isTrue();
+    assertThat(specification.getExchangeClass().equals(BinanceUsExchange.class)).isTrue();
+    assertThat(specification.getResilience()).isNotNull();
+  }
+
+  @Test
+  void systemStatus() throws Exception {
+    assumeProduction();
+    BinanceSystemStatus systemStatus =
+        ((BinanceUsAccountService) exchange.getAccountService()).getSystemStatus();
+    assertThat(systemStatus).isNotNull();
+    // Not yet supported by binance.us
+    assertThat(systemStatus.getStatus()).isNull();
+  }
+
+  protected static void createExchange() throws Exception {
+    exchange = ExchangeFactory.INSTANCE.createExchangeWithoutSpecification(BinanceUsExchange.class);
+    ExchangeSpecification spec = exchange.getDefaultExchangeSpecification();
+    boolean useSandbox =
+        Boolean.parseBoolean(System.getProperty(Exchange.USE_SANDBOX, Boolean.FALSE.toString()));
+    spec.setExchangeSpecificParametersItem(Exchange.USE_SANDBOX, useSandbox);
+    exchange.applySpecification(spec);
+  }
+
+  protected void assumeProduction() {
+    Assumptions.assumeFalse(exchange.usingSandbox(), "Using sandbox");
+  }
+}

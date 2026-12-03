@@ -1,0 +1,7 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+package org.knowm.xchange.bitstamp.dto.account;
+
+public enum BitstampEarnTerm {
+  FLEXIBLE,
+  FIXED
+}

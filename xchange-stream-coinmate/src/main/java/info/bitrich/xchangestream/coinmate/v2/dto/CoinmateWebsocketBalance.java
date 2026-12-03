@@ -1,0 +1,35 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+package info.bitrich.xchangestream.coinmate.v2.dto;
+
+import com.fasterxml.jackson.annotation.JsonCreator;
+import com.fasterxml.jackson.annotation.JsonProperty;
+import java.math.BigDecimal;
+
+public class CoinmateWebsocketBalance {
+
+  @JsonProperty("balance")
+  private final BigDecimal balance;
+
+  @JsonProperty("reserved")
+  private final BigDecimal reserved;
+
+  @JsonCreator
+  public CoinmateWebsocketBalance(
+      @JsonProperty("balance") BigDecimal balance, @JsonProperty("reserved") BigDecimal reserved) {
+    this.balance = balance;
+    this.reserved = reserved;
+  }
+
+  public BigDecimal getBalance() {
+    return this.balance;
+  }
+
+  public BigDecimal getReserved() {
+    return this.reserved;
+  }
+
+  @Override
+  public String toString() {
+    return "CoinmateWebsocketBalance{" + "balance=" + balance + ", reserved=" + reserved + '}';
+  }
+}

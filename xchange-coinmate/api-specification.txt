@@ -1,0 +1,16 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+Coinmate Exchange API specification
+================================
+
+Public API
+
+Documentation
+-------------
+http://docs.coinmate.apiary.io/
+
+Exchange Home
+-------------
+https://coinmate.io/home
+
+
+

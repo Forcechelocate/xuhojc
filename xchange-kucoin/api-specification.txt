@@ -1,0 +1,7 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+Kucoin Exchange API specification
+================================
+
+Documentation
+-------------
+https://kucoinapidocs.docs.apiary.io/#introduction/language-parameters

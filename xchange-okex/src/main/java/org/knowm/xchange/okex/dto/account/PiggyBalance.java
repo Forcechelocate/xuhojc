@@ -1,0 +1,12 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+package org.knowm.xchange.okex.dto.account;
+
+import com.fasterxml.jackson.annotation.JsonProperty;
+import lombok.Getter;
+
+@Getter
+public class PiggyBalance {
+  @JsonProperty private String earnings;
+  @JsonProperty private String ccy;
+  @JsonProperty private String amt;
+}

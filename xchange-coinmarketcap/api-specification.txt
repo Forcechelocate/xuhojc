@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+CoinMarketCap API specification
+================================
+
+Documentation
+-------------
+https://api.coinmarketcap.com - old depracated API
+https://coinmarketcap.com/api/documentation/v1/ - current API

@@ -1,0 +1,20 @@
+{
+  "id" : "ab0ea1a7-de0a-4ddf-b66d-0791d9fd5532",
+  "name" : "api_v4_spot_orders",
+  "request" : {
+    "url" : "/api/v4/spot/orders",
+    "method" : "POST",
+    "bodyPatterns" : [ {
+      "equalToJson": "{\"text\":\"t-valid-limit-sell-order\",\"currency_pair\":\"BTC_USDT\",\"type\":\"limit\",\"side\":\"sell\",\"amount\":\"0.00068\",\"price\":\"29240.7\",\"time_in_force\":\"gtc\"} ",
+      "ignoreArrayOrder" : true,
+      "ignoreExtraElements" : true
+    } ]
+  },
+  "response" : {
+    "status" : 201,
+    "bodyFileName" : "api_v4_spot_orders-valid-limit-sell-order.json"
+  },
+  "uuid" : "ab0ea1a7-de0a-4ddf-b66d-0791d9fd5532",
+  "persistent" : true,
+  "insertionIndex" : 31
+}

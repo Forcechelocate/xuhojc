@@ -1,0 +1,30 @@
+// 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+package org.knowm.xchange.hitbtc.v2.dto;
+
+import com.fasterxml.jackson.annotation.JsonProperty;
+import java.math.BigDecimal;
+
+public class HitbtcOrderLimit {
+
+  private final BigDecimal price;
+  private final BigDecimal size;
+
+  public HitbtcOrderLimit(
+      @JsonProperty("price") BigDecimal price, @JsonProperty("size") BigDecimal size) {
+    this.price = price;
+    this.size = size;
+  }
+
+  public BigDecimal getPrice() {
+    return price;
+  }
+
+  public BigDecimal getSize() {
+    return size;
+  }
+
+  @Override
+  public String toString() {
+    return "HitbtcOrderLimit{" + "price=" + price + ", size=" + size + '}';
+  }
+}
